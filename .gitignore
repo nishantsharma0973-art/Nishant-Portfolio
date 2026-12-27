@@ -1,6 +1,7 @@
 node_modules/
 dist/
 .openai/
+.netlify/
 *.tsbuildinfo
 .vite/
 .env*
